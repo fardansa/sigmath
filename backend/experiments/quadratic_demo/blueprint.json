@@ -1,0 +1,20 @@
+{
+  "id": "bp_demo",
+  "revision": 1,
+  "formula": "y = x² − 4",
+  "objective": "Mengubah tabel nilai menjadi sketsa grafik fungsi kuadrat",
+  "math": {
+    "c": -4,
+    "points": [[-2, 0], [-1, -3], [0, -4], [1, -3], [2, 0]],
+    "vertex": [0, -4],
+    "symmetry_x": 0,
+    "quiz": {"x": 3, "answer": [3, 5]}
+  },
+  "scenes": [
+    {"id": "substitute", "screen_text": "Substitusi nilai x", "narration": "Kita mulai dengan fungsi y sama dengan x kuadrat dikurangi empat. Coba masukkan x sama dengan satu. Satu kuadrat adalah satu. Dikurangi empat, hasilnya negatif tiga."},
+    {"id": "table", "screen_text": "Menyusun tabel", "narration": "Sekarang, hitung nilai y untuk beberapa nilai x. Dari negatif dua sampai dua, hasilnya berturut turut nol, negatif tiga, negatif empat, negatif tiga, dan nol. Kita susun semuanya dalam tabel."},
+    {"id": "plot", "screen_text": "Menempatkan titik", "narration": "Setiap pasangan pada tabel menjadi satu titik. Misalnya, titik satu, negatif tiga. Bergerak satu langkah ke kanan, lalu tiga langkah ke bawah."},
+    {"id": "curve", "screen_text": "Menggambar parabola", "narration": "Melalui titik titik itu, kita gambar kurva halus yang terbuka ke atas. Titik terendahnya ada di nol, negatif empat. Kedua sisinya simetris terhadap sumbu y."},
+    {"id": "quiz", "screen_text": "Coba prediksi titik", "narration": "Sekarang, jika x sama dengan tiga, di mana titiknya? Coba hitung sebentar."}
+  ]
+}

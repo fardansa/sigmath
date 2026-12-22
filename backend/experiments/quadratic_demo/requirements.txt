@@ -1,0 +1,6 @@
+manim>=0.19,<0.20
+google-genai>=3.0,<4
+python-dotenv>=1,<2
+imageio-ffmpeg>=0.6,<1
+
+piper-tts>=1.5,<2

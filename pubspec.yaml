@@ -1,0 +1,38 @@
+name: sigmath
+description: "Aplikasi asisten video pembelajaran matematika untuk guru."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  image_picker: ^1.2.4
+  video_player: ^2.14.1
+  http: ^1.7.0
+  file_picker: ^13.6.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Plus Jakarta Sans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans.ttf
+    - family: Red Hat Mono
+      fonts:
+        - asset: assets/fonts/RedHatMono.ttf
